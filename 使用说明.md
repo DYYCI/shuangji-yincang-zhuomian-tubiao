@@ -1,4 +1,4 @@
-# 桌面双击切换图标（Desktop Icon Toggle）
+# 双击隐藏桌面图标
 
 在 Windows 桌面**空白处**双击左键，即可显示 / 隐藏桌面图标。纯 Python + ctypes，无第三方依赖，无需编译。
 
